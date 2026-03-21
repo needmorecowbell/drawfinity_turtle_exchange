@@ -1,0 +1,7 @@
+{
+  "title": "Fibonacci Spiral",
+  "description": "Golden spiral traced through Fibonacci-proportioned arcs, the geometry behind shell growth and phyllotaxis",
+  "author": "drawfinity",
+  "tags": ["nature", "math", "golden-ratio", "fibonacci"],
+  "version": "1.0.0"
+}

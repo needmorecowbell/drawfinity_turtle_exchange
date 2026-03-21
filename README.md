@@ -16,6 +16,12 @@ For the full list of available turtle commands, see the [Turtle Graphics Documen
 | [Tree](scripts/tree) | Recursive branching fractal tree | fractal, recursive, nature |
 | [Sierpinski Triangle](scripts/sierpinski-triangle) | Sierpinski triangle via recursive subdivision | fractal, recursive, math |
 | [Phyllotaxis](scripts/phyllotaxis) | Sunflower spiral pattern using the golden angle found in nature | nature, math, colorful, golden-ratio |
+| [Fibonacci Spiral](scripts/fibonacci-spiral) | Golden spiral traced through Fibonacci-proportioned arcs | nature, math, golden-ratio, fibonacci |
+| [Barnsley Fern](scripts/fern) | Iterative function system producing a realistic self-similar fern frond | nature, fractal, math, self-similar |
+| [Dandelion Seed Head](scripts/dandelion) | Golden-angle seed stalks with delicate pappus filaments | nature, golden-ratio, phyllotaxis, colorful |
+| [Nautilus Shell](scripts/nautilus) | Logarithmic spiral with chambered walls mimicking a nautilus cross-section | nature, math, golden-ratio, logarithmic-spiral |
+| [Coral Growth](scripts/coral) | Recursive branching coral with transparency layers simulating depth | nature, fractal, recursive, colorful |
+| [Spiderweb](scripts/spiderweb) | Orb-weaver spiderweb with radial frame threads and spiral sticky silk | nature, geometric, beginner |
 
 ## Contributing
 

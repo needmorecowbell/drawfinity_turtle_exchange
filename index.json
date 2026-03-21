@@ -54,6 +54,60 @@
       "tags": ["nature", "math", "colorful", "golden-ratio"],
       "path": "scripts/phyllotaxis",
       "version": "1.0.0"
+    },
+    {
+      "id": "fibonacci-spiral",
+      "title": "Fibonacci Spiral",
+      "description": "Golden spiral traced through Fibonacci-proportioned arcs, the geometry behind shell growth and phyllotaxis",
+      "author": "drawfinity",
+      "tags": ["nature", "math", "golden-ratio", "fibonacci"],
+      "path": "scripts/fibonacci-spiral",
+      "version": "1.0.0"
+    },
+    {
+      "id": "fern",
+      "title": "Barnsley Fern",
+      "description": "Iterative function system producing a realistic self-similar fern frond",
+      "author": "drawfinity",
+      "tags": ["nature", "fractal", "math", "self-similar"],
+      "path": "scripts/fern",
+      "version": "1.0.0"
+    },
+    {
+      "id": "dandelion",
+      "title": "Dandelion Seed Head",
+      "description": "Golden-angle seed stalks with delicate pappus filaments, a phyllotaxis cousin",
+      "author": "drawfinity",
+      "tags": ["nature", "golden-ratio", "phyllotaxis", "colorful"],
+      "path": "scripts/dandelion",
+      "version": "1.0.0"
+    },
+    {
+      "id": "nautilus",
+      "title": "Nautilus Shell",
+      "description": "Logarithmic spiral with chambered walls mimicking a nautilus cross-section",
+      "author": "drawfinity",
+      "tags": ["nature", "math", "golden-ratio", "logarithmic-spiral"],
+      "path": "scripts/nautilus",
+      "version": "1.0.0"
+    },
+    {
+      "id": "coral",
+      "title": "Coral Growth",
+      "description": "Recursive branching coral with transparency layers simulating depth",
+      "author": "drawfinity",
+      "tags": ["nature", "fractal", "recursive", "colorful"],
+      "path": "scripts/coral",
+      "version": "1.0.0"
+    },
+    {
+      "id": "spiderweb",
+      "title": "Spiderweb",
+      "description": "Orb-weaver spiderweb with radial frame threads and spiral sticky silk",
+      "author": "drawfinity",
+      "tags": ["nature", "geometric", "beginner"],
+      "path": "scripts/spiderweb",
+      "version": "1.0.0"
     }
   ]
 }

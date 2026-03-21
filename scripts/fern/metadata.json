@@ -1,0 +1,7 @@
+{
+  "title": "Barnsley Fern",
+  "description": "Iterative function system producing a realistic self-similar fern frond",
+  "author": "drawfinity",
+  "tags": ["nature", "fractal", "math", "self-similar"],
+  "version": "1.0.0"
+}
