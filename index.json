@@ -1,4 +1,5 @@
 {
+  "version": "2026-03-21T00:00:00Z",
   "scripts": [
     {
       "id": "spiral",
@@ -6,7 +7,8 @@
       "description": "A colorful angular spiral",
       "author": "drawfinity",
       "tags": ["colorful", "geometric", "beginner"],
-      "path": "scripts/spiral"
+      "path": "scripts/spiral",
+      "version": "1.0.0"
     },
     {
       "id": "star",
@@ -14,7 +16,8 @@
       "description": "A repeating star pattern",
       "author": "drawfinity",
       "tags": ["geometric", "beginner"],
-      "path": "scripts/star"
+      "path": "scripts/star",
+      "version": "1.0.0"
     },
     {
       "id": "koch-curve",
@@ -22,7 +25,8 @@
       "description": "Recursive Koch snowflake fractal",
       "author": "drawfinity",
       "tags": ["fractal", "recursive", "math"],
-      "path": "scripts/koch-curve"
+      "path": "scripts/koch-curve",
+      "version": "1.0.0"
     },
     {
       "id": "tree",
@@ -30,7 +34,8 @@
       "description": "Recursive branching fractal tree",
       "author": "drawfinity",
       "tags": ["fractal", "recursive", "nature"],
-      "path": "scripts/tree"
+      "path": "scripts/tree",
+      "version": "1.0.0"
     },
     {
       "id": "sierpinski-triangle",
@@ -38,7 +43,8 @@
       "description": "Sierpinski triangle via recursive subdivision",
       "author": "drawfinity",
       "tags": ["fractal", "recursive", "math"],
-      "path": "scripts/sierpinski-triangle"
+      "path": "scripts/sierpinski-triangle",
+      "version": "1.0.0"
     }
   ]
 }

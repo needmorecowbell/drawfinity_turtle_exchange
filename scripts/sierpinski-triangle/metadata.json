@@ -2,5 +2,6 @@
   "title": "Sierpinski Triangle",
   "description": "Sierpinski triangle via recursive subdivision",
   "author": "drawfinity",
-  "tags": ["fractal", "recursive", "math"]
+  "tags": ["fractal", "recursive", "math"],
+  "version": "1.0.0"
 }

@@ -2,5 +2,6 @@
   "title": "Tree",
   "description": "Recursive branching fractal tree",
   "author": "drawfinity",
-  "tags": ["fractal", "recursive", "nature"]
+  "tags": ["fractal", "recursive", "nature"],
+  "version": "1.0.0"
 }

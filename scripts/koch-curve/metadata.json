@@ -2,5 +2,6 @@
   "title": "Koch Curve",
   "description": "Recursive Koch snowflake fractal",
   "author": "drawfinity",
-  "tags": ["fractal", "recursive", "math"]
+  "tags": ["fractal", "recursive", "math"],
+  "version": "1.0.0"
 }
