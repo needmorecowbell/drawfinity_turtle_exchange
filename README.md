@@ -1,36 +1,19 @@
 # Drawfinity Turtle Exchange
 
-A community script exchange service for [Drawfinity](https://github.com/needmorecowbell/drawfinity) turtle graphics. Browse, publish, and import Lua turtle scripts.
+A community collection of Lua turtle graphics scripts for [Drawfinity](https://github.com/needmorecowbell/drawfinity).
 
-## Running
+Browse the scripts in the `scripts/` directory, or import them directly from Drawfinity's turtle mode.
 
-```bash
-cargo run
-# or with options:
-cargo run -- --port 8081 --database-url sqlite:exchange.db
-```
+## Scripts
 
-## API
+| Script | Description | Tags |
+|--------|-------------|------|
+| [Spiral](scripts/spiral) | Colorful angular spiral that cycles through rainbow colors | colorful, spiral, rainbow |
+| [Star](scripts/star) | A star pattern created by repeating forward-and-turn movements | pattern, star, geometric |
+| [Koch Curve](scripts/koch-curve) | Recursive Koch snowflake fractal | fractal, recursive, math |
+| [Tree](scripts/tree) | Fractal tree with branches that get thinner and greener as they grow | fractal, recursive, nature |
+| [Sierpinski Triangle](scripts/sierpinski-triangle) | Recursive Sierpinski triangle fractal | fractal, recursive, math |
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/health` | Health check |
-| GET | `/api/scripts` | List/search scripts (query: `q`, `tags`, `page`, `per_page`) |
-| GET | `/api/scripts/:id` | Get a single script |
-| POST | `/api/scripts` | Publish a new script |
-| PUT | `/api/scripts/:id` | Update a script |
+## Contributing
 
-## Script Schema
-
-```json
-{
-  "id": "uuid",
-  "title": "Koch Snowflake",
-  "description": "Recursive Koch curve fractal",
-  "author": "username",
-  "code": "-- Lua source code",
-  "tags": ["fractal", "recursive"],
-  "created_at": "2026-03-20T00:00:00Z",
-  "updated_at": "2026-03-20T00:00:00Z"
-}
-```
+Want to add your own script? See [CONTRIBUTING.md](CONTRIBUTING.md) for instructions.

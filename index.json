@@ -1,0 +1,44 @@
+{
+  "scripts": [
+    {
+      "id": "spiral",
+      "title": "Spiral",
+      "description": "Colorful angular spiral that cycles through rainbow colors",
+      "author": "drawfinity",
+      "tags": ["colorful", "spiral", "rainbow"],
+      "path": "scripts/spiral"
+    },
+    {
+      "id": "star",
+      "title": "Star",
+      "description": "A star pattern created by repeating forward-and-turn movements",
+      "author": "drawfinity",
+      "tags": ["pattern", "star", "geometric"],
+      "path": "scripts/star"
+    },
+    {
+      "id": "koch-curve",
+      "title": "Koch Curve",
+      "description": "Recursive Koch snowflake fractal",
+      "author": "drawfinity",
+      "tags": ["fractal", "recursive", "math"],
+      "path": "scripts/koch-curve"
+    },
+    {
+      "id": "tree",
+      "title": "Tree",
+      "description": "Fractal tree with branches that get thinner and greener as they grow",
+      "author": "drawfinity",
+      "tags": ["fractal", "recursive", "nature"],
+      "path": "scripts/tree"
+    },
+    {
+      "id": "sierpinski-triangle",
+      "title": "Sierpinski Triangle",
+      "description": "Recursive Sierpinski triangle fractal",
+      "author": "drawfinity",
+      "tags": ["fractal", "recursive", "math"],
+      "path": "scripts/sierpinski-triangle"
+    }
+  ]
+}
