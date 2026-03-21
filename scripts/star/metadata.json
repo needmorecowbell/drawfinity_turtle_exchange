@@ -1,6 +1,6 @@
 {
   "title": "Star",
-  "description": "A star pattern created by repeating forward-and-turn movements",
+  "description": "A repeating star pattern",
   "author": "drawfinity",
-  "tags": ["pattern", "star", "geometric"]
+  "tags": ["geometric", "beginner"]
 }

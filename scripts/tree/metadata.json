@@ -1,6 +1,6 @@
 {
   "title": "Tree",
-  "description": "Fractal tree with branches that get thinner and greener as they grow",
+  "description": "Recursive branching fractal tree",
   "author": "drawfinity",
   "tags": ["fractal", "recursive", "nature"]
 }

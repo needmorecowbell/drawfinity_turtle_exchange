@@ -1,6 +1,6 @@
 {
   "title": "Sierpinski Triangle",
-  "description": "Recursive Sierpinski triangle fractal",
+  "description": "Sierpinski triangle via recursive subdivision",
   "author": "drawfinity",
   "tags": ["fractal", "recursive", "math"]
 }
