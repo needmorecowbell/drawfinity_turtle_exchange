@@ -2,6 +2,9 @@
 -- Seeds are placed at the golden angle apart, creating
 -- the classic sunflower seed arrangement found in nature.
 
+-- Capture starting position so the pattern draws relative to placement
+local origin_x, origin_y = position()
+
 local golden_angle = 137.507764
 local scale = 4
 local num_seeds = 300
@@ -12,8 +15,8 @@ for n = 1, num_seeds do
   local radius = math.sqrt(n) * scale
   local angle_rad = math.rad(angle_deg)
 
-  local x = radius * math.cos(angle_rad)
-  local y = radius * math.sin(angle_rad)
+  local x = origin_x + radius * math.cos(angle_rad)
+  local y = origin_y + radius * math.sin(angle_rad)
 
   -- Move to seed position without drawing
   penup()
