@@ -45,6 +45,15 @@
       "tags": ["fractal", "recursive", "math"],
       "path": "scripts/sierpinski-triangle",
       "version": "1.0.0"
+    },
+    {
+      "id": "phyllotaxis",
+      "title": "Phyllotaxis",
+      "description": "Sunflower spiral pattern using the golden angle found in nature",
+      "author": "drawfinity",
+      "tags": ["nature", "math", "colorful", "golden-ratio"],
+      "path": "scripts/phyllotaxis",
+      "version": "1.0.0"
     }
   ]
 }
