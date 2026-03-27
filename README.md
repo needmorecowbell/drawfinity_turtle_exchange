@@ -22,6 +22,16 @@ For the full list of available turtle commands, see the [Turtle Graphics Documen
 | [Nautilus Shell](scripts/nautilus) | Logarithmic spiral with chambered walls mimicking a nautilus cross-section | nature, math, golden-ratio, logarithmic-spiral |
 | [Coral Growth](scripts/coral) | Recursive branching coral with transparency layers simulating depth | nature, fractal, recursive, colorful |
 | [Spiderweb](scripts/spiderweb) | Orb-weaver spiderweb with radial frame threads and spiral sticky silk | nature, geometric, beginner |
+| [Shape Showcase](scripts/shape-showcase) | Displays all four shape types side by side with fill colors | shapes, fillcolor, beginner |
+| [Smiley Face](scripts/smiley-face) | Filled circle with overdraw eyes and smile arc | shapes, fillcolor, overdraw, creative |
+| [Brush Preset Comparison](scripts/brush-presets) | Wavy lines comparing pen, pencil, marker, and highlighter | penpreset, penopacity, penwidth, comparison |
+| [Flower Garden](scripts/flower-garden) | Spawned turtles draw flowers with ellipse petals and stems | spawn, shapes, multi-turtle, creative |
+| [Spirograph with Erasing](scripts/spirograph-erase) | Dense spirograph with an X erased through it and a star at center | penmode, erase, shapes, math, spirograph |
+| [Sierpinski Zoom](scripts/sierpinski-zoom) | Fractal zoom Sierpinski triangle with 1093 spawned turtles | fractal, spawn, zoom, scale, advanced |
+| [Fractal Zoom Tree](scripts/fractal-zoom-tree) | Recursive tree with spawned child trees at each tip | fractal, spawn, zoom, scale, advanced |
+| [Game of Life](scripts/game-of-life) | Conway's Game of Life on a 25x25 grid with 625 cell turtles | cellular-automata, spawn, simulate, blackboard, advanced |
+| [Langton's Ant](scripts/langtons-ant) | Cellular automaton producing order from chaos after 10000 steps | cellular-automata, simulate, blackboard, advanced |
+| [Starfield](scripts/starfield) | Parallax starfield simulation with 120 spawned stars | spawn, animation, creative, space |
 
 ## Contributing
 

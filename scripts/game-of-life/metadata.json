@@ -1,0 +1,7 @@
+{
+  "title": "Game of Life",
+  "description": "Conway's Game of Life on a 25x25 grid with 625 spawned cell turtles and blackboard state",
+  "author": "drawfinity",
+  "tags": ["cellular-automata", "spawn", "simulate", "blackboard", "advanced"],
+  "version": "1.0.0"
+}

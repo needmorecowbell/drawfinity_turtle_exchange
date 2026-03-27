@@ -1,0 +1,7 @@
+{
+  "title": "Smiley Face",
+  "description": "Filled circle with overdraw eyes and smile arc, demonstrating layered drawing with fill colors",
+  "author": "drawfinity",
+  "tags": ["shapes", "fillcolor", "overdraw", "creative"],
+  "version": "1.0.0"
+}

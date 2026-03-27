@@ -1,0 +1,7 @@
+{
+  "title": "Spirograph with Erasing",
+  "description": "Dense spirograph with an X erased through it and a star drawn at center, demonstrating penmode erase",
+  "author": "drawfinity",
+  "tags": ["penmode", "erase", "shapes", "math", "spirograph"],
+  "version": "1.0.0"
+}

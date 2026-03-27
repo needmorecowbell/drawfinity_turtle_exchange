@@ -1,0 +1,7 @@
+{
+  "title": "Sierpinski Zoom",
+  "description": "Fractal zoom Sierpinski triangle with 1093 spawned turtles across 7 scale levels",
+  "author": "drawfinity",
+  "tags": ["fractal", "spawn", "zoom", "scale", "advanced"],
+  "version": "1.0.0"
+}

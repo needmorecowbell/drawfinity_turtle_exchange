@@ -1,0 +1,7 @@
+{
+  "title": "Starfield",
+  "description": "Parallax starfield simulation with 120 spawned stars streaming outward from center",
+  "author": "drawfinity",
+  "tags": ["spawn", "animation", "creative", "space"],
+  "version": "1.0.0"
+}

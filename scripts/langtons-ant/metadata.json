@@ -1,0 +1,7 @@
+{
+  "title": "Langton's Ant",
+  "description": "Cellular automaton where a single ant flips cells, producing order from chaos after 10000 steps",
+  "author": "drawfinity",
+  "tags": ["cellular-automata", "simulate", "blackboard", "advanced"],
+  "version": "1.0.0"
+}

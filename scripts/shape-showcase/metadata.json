@@ -1,0 +1,7 @@
+{
+  "title": "Shape Showcase",
+  "description": "Displays all four shape types (rectangle, ellipse, polygon, star) side by side with fill colors",
+  "author": "drawfinity",
+  "tags": ["shapes", "fillcolor", "beginner"],
+  "version": "1.0.0"
+}

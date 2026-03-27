@@ -1,0 +1,7 @@
+{
+  "title": "Fractal Zoom Tree",
+  "description": "Recursive branching tree with spawned child trees at 1/10 scale at each tip, revealing detail on zoom",
+  "author": "drawfinity",
+  "tags": ["fractal", "spawn", "zoom", "scale", "advanced"],
+  "version": "1.0.0"
+}

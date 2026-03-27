@@ -1,0 +1,7 @@
+{
+  "title": "Flower Garden",
+  "description": "Spawned turtles draw flowers with ellipse petals, stems, and ground using multi-turtle coordination",
+  "author": "drawfinity",
+  "tags": ["spawn", "shapes", "multi-turtle", "creative"],
+  "version": "1.0.0"
+}

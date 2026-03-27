@@ -108,6 +108,96 @@
       "tags": ["nature", "geometric", "beginner"],
       "path": "scripts/spiderweb",
       "version": "1.0.0"
+    },
+    {
+      "id": "shape-showcase",
+      "title": "Shape Showcase",
+      "description": "Displays all four shape types (rectangle, ellipse, polygon, star) side by side with fill colors",
+      "author": "drawfinity",
+      "tags": ["shapes", "fillcolor", "beginner"],
+      "path": "scripts/shape-showcase",
+      "version": "1.0.0"
+    },
+    {
+      "id": "smiley-face",
+      "title": "Smiley Face",
+      "description": "Filled circle with overdraw eyes and smile arc, demonstrating layered drawing with fill colors",
+      "author": "drawfinity",
+      "tags": ["shapes", "fillcolor", "overdraw", "creative"],
+      "path": "scripts/smiley-face",
+      "version": "1.0.0"
+    },
+    {
+      "id": "brush-presets",
+      "title": "Brush Preset Comparison",
+      "description": "Wavy lines comparing pen, pencil, marker, and highlighter at varying widths and opacities",
+      "author": "drawfinity",
+      "tags": ["penpreset", "penopacity", "penwidth", "comparison"],
+      "path": "scripts/brush-presets",
+      "version": "1.0.0"
+    },
+    {
+      "id": "flower-garden",
+      "title": "Flower Garden",
+      "description": "Spawned turtles draw flowers with ellipse petals, stems, and ground using multi-turtle coordination",
+      "author": "drawfinity",
+      "tags": ["spawn", "shapes", "multi-turtle", "creative"],
+      "path": "scripts/flower-garden",
+      "version": "1.0.0"
+    },
+    {
+      "id": "spirograph-erase",
+      "title": "Spirograph with Erasing",
+      "description": "Dense spirograph with an X erased through it and a star drawn at center, demonstrating penmode erase",
+      "author": "drawfinity",
+      "tags": ["penmode", "erase", "shapes", "math", "spirograph"],
+      "path": "scripts/spirograph-erase",
+      "version": "1.0.0"
+    },
+    {
+      "id": "sierpinski-zoom",
+      "title": "Sierpinski Zoom",
+      "description": "Fractal zoom Sierpinski triangle with 1093 spawned turtles across 7 scale levels",
+      "author": "drawfinity",
+      "tags": ["fractal", "spawn", "zoom", "scale", "advanced"],
+      "path": "scripts/sierpinski-zoom",
+      "version": "1.0.0"
+    },
+    {
+      "id": "fractal-zoom-tree",
+      "title": "Fractal Zoom Tree",
+      "description": "Recursive branching tree with spawned child trees at 1/10 scale at each tip, revealing detail on zoom",
+      "author": "drawfinity",
+      "tags": ["fractal", "spawn", "zoom", "scale", "advanced"],
+      "path": "scripts/fractal-zoom-tree",
+      "version": "1.0.0"
+    },
+    {
+      "id": "game-of-life",
+      "title": "Game of Life",
+      "description": "Conway's Game of Life on a 25x25 grid with 625 spawned cell turtles and blackboard state",
+      "author": "drawfinity",
+      "tags": ["cellular-automata", "spawn", "simulate", "blackboard", "advanced"],
+      "path": "scripts/game-of-life",
+      "version": "1.0.0"
+    },
+    {
+      "id": "langtons-ant",
+      "title": "Langton's Ant",
+      "description": "Cellular automaton where a single ant flips cells, producing order from chaos after 10000 steps",
+      "author": "drawfinity",
+      "tags": ["cellular-automata", "simulate", "blackboard", "advanced"],
+      "path": "scripts/langtons-ant",
+      "version": "1.0.0"
+    },
+    {
+      "id": "starfield",
+      "title": "Starfield",
+      "description": "Parallax starfield simulation with 120 spawned stars streaming outward from center",
+      "author": "drawfinity",
+      "tags": ["spawn", "animation", "creative", "space"],
+      "path": "scripts/starfield",
+      "version": "1.0.0"
     }
   ]
 }
